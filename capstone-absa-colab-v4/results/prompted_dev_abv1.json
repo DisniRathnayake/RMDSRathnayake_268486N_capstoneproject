@@ -1,0 +1,68 @@
+{
+  "method": "prompted",
+  "n": 100,
+  "json_validity_rate": 0.91,
+  "seconds_per_review": 3.358411359786987,
+  "metrics": {
+    "aspect_exact": {
+      "precision": 0.48175182481751827,
+      "recall": 0.66,
+      "f1": 0.5569620253164558
+    },
+    "aspect_relaxed": {
+      "precision": 0.5401459854014599,
+      "recall": 0.74,
+      "f1": 0.6244725738396625
+    },
+    "pair_exact": {
+      "precision": 0.4233576642335766,
+      "recall": 0.58,
+      "f1": 0.4894514767932489
+    },
+    "pair_relaxed": {
+      "precision": 0.4744525547445255,
+      "recall": 0.65,
+      "f1": 0.5485232067510548
+    }
+  },
+  "metrics_strict_all": {
+    "aspect_exact": {
+      "precision": 0.48175182481751827,
+      "recall": 0.6285714285714286,
+      "f1": 0.5454545454545454
+    },
+    "aspect_relaxed": {
+      "precision": 0.5401459854014599,
+      "recall": 0.7047619047619048,
+      "f1": 0.6115702479338843
+    },
+    "pair_exact": {
+      "precision": 0.4233576642335766,
+      "recall": 0.5523809523809524,
+      "f1": 0.4793388429752066
+    },
+    "pair_relaxed": {
+      "precision": 0.4744525547445255,
+      "recall": 0.6190476190476191,
+      "f1": 0.5371900826446281
+    }
+  },
+  "metrics_scope_note": "metrics = valid outputs only; metrics_strict_all = all sentences",
+  "failure_breakdown": {
+    "bad sentiment": 1,
+    "reason not a span of the review": 5,
+    "aspect not a span of the review": 3
+  },
+  "first_try_failure_breakdown": {
+    "truncated or malformed JSON": 1,
+    "reason not a span of the review": 5,
+    "aspect not a span of the review": 5
+  },
+  "retry_recovered": 2,
+  "pair_exact_f1_ci": [
+    0.4894514767932489,
+    0.39826839826839827,
+    0.5836909871244635
+  ],
+  "prompt_version": "v1"
+}

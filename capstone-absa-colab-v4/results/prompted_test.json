@@ -1,0 +1,69 @@
+{
+  "method": "prompted",
+  "n": 1025,
+  "json_validity_rate": 0.9765853658536585,
+  "seconds_per_review": 3.013537996803842,
+  "metrics": {
+    "aspect_exact": {
+      "precision": 0.5966149506346967,
+      "recall": 0.6609375,
+      "f1": 0.6271312083024462
+    },
+    "aspect_relaxed": {
+      "precision": 0.6664315937940761,
+      "recall": 0.73828125,
+      "f1": 0.7005189028910304
+    },
+    "pair_exact": {
+      "precision": 0.538787023977433,
+      "recall": 0.596875,
+      "f1": 0.5663454410674574
+    },
+    "pair_relaxed": {
+      "precision": 0.6008462623413258,
+      "recall": 0.665625,
+      "f1": 0.6315789473684211
+    }
+  },
+  "metrics_strict_all": {
+    "aspect_exact": {
+      "precision": 0.5966149506346967,
+      "recall": 0.6453089244851259,
+      "f1": 0.6200073286918285
+    },
+    "aspect_relaxed": {
+      "precision": 0.6664315937940761,
+      "recall": 0.7208237986270023,
+      "f1": 0.6925613777940638
+    },
+    "pair_exact": {
+      "precision": 0.538787023977433,
+      "recall": 0.5827612509534706,
+      "f1": 0.559912055698058
+    },
+    "pair_relaxed": {
+      "precision": 0.6008462623413258,
+      "recall": 0.6498855835240275,
+      "f1": 0.6244045437889336
+    }
+  },
+  "metrics_scope_note": "metrics = valid outputs only; metrics_strict_all = all sentences",
+  "failure_breakdown": {
+    "reason not a span of the review": 11,
+    "malformed JSON": 2,
+    "aspect not a span of the review": 11
+  },
+  "first_try_failure_breakdown": {
+    "reason not a span of the review": 23,
+    "aspect not a span of the review": 15,
+    "malformed JSON": 2,
+    "missing keys": 2
+  },
+  "retry_recovered": 18,
+  "pair_exact_f1_ci": [
+    0.5663454410674574,
+    0.5398000740466494,
+    0.5923473142016189
+  ],
+  "prompt_version": "v2"
+}

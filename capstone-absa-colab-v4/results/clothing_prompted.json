@@ -2,100 +2,100 @@
   "method": "prompted",
   "domain": "clothing",
   "gold_reviews": 300,
-  "sentence_json_validity_rate": 0.9258353708231459,
-  "seconds_per_review": 16.102231952349346,
+  "sentence_json_validity_rate": 0.9665851670741646,
+  "seconds_per_review": 10.040854386488597,
   "level_of_primary_metrics": "category (canonical aspect categories, one label per category per review)",
   "metrics": {
     "aspect_exact": {
-      "precision": 0.28967495219885275,
-      "recall": 0.49429037520391517,
-      "f1": 0.3652802893309222
+      "precision": 0.3198494825964252,
+      "recall": 0.47752808988764045,
+      "f1": 0.38309859154929576
     },
     "aspect_relaxed": {
-      "precision": 0.3078393881453155,
-      "recall": 0.5252854812398042,
-      "f1": 0.38818565400843885
+      "precision": 0.33113828786453436,
+      "recall": 0.4943820224719101,
+      "f1": 0.39661971830985915
     },
     "pair_exact": {
-      "precision": 0.2304015296367113,
-      "recall": 0.3931484502446982,
-      "f1": 0.29053646775165765
+      "precision": 0.2671683913452493,
+      "recall": 0.398876404494382,
+      "f1": 0.32
     },
     "pair_relaxed": {
-      "precision": 0.2447418738049713,
-      "recall": 0.4176182707993475,
-      "f1": 0.3086196503918023
+      "precision": 0.2793979303857008,
+      "recall": 0.41713483146067415,
+      "f1": 0.3346478873239436
     }
   },
   "metrics_strict_all": {
     "aspect_exact": {
-      "precision": 0.28507462686567164,
-      "recall": 0.45858343337334934,
-      "f1": 0.3515876668200644
+      "precision": 0.3247933884297521,
+      "recall": 0.4717887154861945,
+      "f1": 0.38472834067547723
     },
     "aspect_relaxed": {
-      "precision": 0.30074626865671644,
-      "recall": 0.4837935174069628,
-      "f1": 0.37091578462954444
+      "precision": 0.33553719008264465,
+      "recall": 0.48739495798319327,
+      "f1": 0.39745472344591287
     },
     "pair_exact": {
-      "precision": 0.2253731343283582,
-      "recall": 0.3625450180072029,
-      "f1": 0.27795674183156927
+      "precision": 0.2694214876033058,
+      "recall": 0.39135654261704683,
+      "f1": 0.3191385217816936
     },
     "pair_relaxed": {
-      "precision": 0.2380597014925373,
-      "recall": 0.382953181272509,
-      "f1": 0.29360331339162443
+      "precision": 0.2809917355371901,
+      "recall": 0.40816326530612246,
+      "f1": 0.332843857072932
     }
   },
-  "scored_reviews": 225,
-  "excluded_reviews": 75,
+  "scored_reviews": 262,
+  "excluded_reviews": 38,
   "pair_exact_f1_ci": [
-    0.29053646775165765,
-    0.2578728461081402,
-    0.3209439528023599
+    0.32,
+    0.2873239436619719,
+    0.34927953890489916
   ],
   "aspect_exact_f1_ci": [
-    0.3652802893309222,
-    0.33236490412550845,
-    0.3990903922683342
+    0.38309859154929576,
+    0.3522458628841608,
+    0.40962506994963627
   ],
   "agreement": {
     "min_gold_mentions": 10,
     "categories_in_gold": 11,
     "categories_found_by_system": 11,
-    "net_sentiment_pearson": 0.7401784610424552,
-    "net_sentiment_spearman": 0.7181818181818183,
-    "mention_count_spearman": 0.9519475725086761,
+    "net_sentiment_pearson": 0.7501474973743929,
+    "net_sentiment_spearman": 0.8272727272727273,
+    "mention_count_spearman": 0.9452153335028519,
     "table": [
       {
         "category": "color",
         "gold_mentions": 30,
         "gold_net": 0.3,
-        "sys_mentions": 26,
-        "sys_net": 0.34615384615384615
+        "sys_mentions": 25,
+        "sys_net": 0.28
       },
       {
         "category": "comfort",
         "gold_mentions": 66,
         "gold_net": 0.3181818181818182,
-        "sys_mentions": 29,
-        "sys_net": 0.10344827586206896
+        "sys_mentions": 31,
+        "sys_net": 0.2903225806451613
       },
       {
         "category": "durability",
         "gold_mentions": 22,
         "gold_net": -0.3181818181818182,
-        "sys_mentions": 12,
-        "sys_net": 0.0
+        "sys_mentions": 10,
+        "sys_net": -0.2
       },
       {
         "category": "fit",
         "gold_mentions": 94,
         "gold_net": 0.2127659574468085,
-        "sys_mentions": 68,
-        "sys_net": 0.3088235294117647
+        "sys_mentions": 67,
+        "sys_net": 0.2537313432835821
       },
       {
         "category": "length",
@@ -108,43 +108,43 @@
         "category": "material",
         "gold_mentions": 76,
         "gold_net": 0.10526315789473684,
-        "sys_mentions": 55,
-        "sys_net": 0.03636363636363636
+        "sys_mentions": 56,
+        "sys_net": -0.08928571428571429
       },
       {
         "category": "price",
         "gold_mentions": 30,
         "gold_net": -0.03333333333333333,
-        "sys_mentions": 21,
-        "sys_net": 0.09523809523809523
+        "sys_mentions": 19,
+        "sys_net": 0.21052631578947367
       },
       {
         "category": "quality",
         "gold_mentions": 57,
         "gold_net": -0.08771929824561403,
-        "sys_mentions": 29,
-        "sys_net": -0.20689655172413793
+        "sys_mentions": 28,
+        "sys_net": -0.14285714285714285
       },
       {
         "category": "size",
         "gold_mentions": 56,
         "gold_net": -0.6071428571428571,
-        "sys_mentions": 38,
-        "sys_net": -0.34210526315789475
+        "sys_mentions": 40,
+        "sys_net": -0.4
       },
       {
         "category": "stretch",
         "gold_mentions": 17,
         "gold_net": -0.11764705882352941,
-        "sys_mentions": 11,
-        "sys_net": -0.18181818181818182
+        "sys_mentions": 15,
+        "sys_net": -0.13333333333333333
       },
       {
         "category": "style",
         "gold_mentions": 94,
         "gold_net": 0.48936170212765956,
-        "sys_mentions": 43,
-        "sys_net": 0.37209302325581395
+        "sys_mentions": 46,
+        "sys_net": 0.21739130434782608
       }
     ]
   },
@@ -153,33 +153,33 @@
   "gold_literal_whole_word_share": 0.39880239520958083,
   "metrics_span_literal_gold": {
     "aspect_exact": {
-      "precision": 0.15164520743919885,
-      "recall": 0.4851258581235698,
-      "f1": 0.23106267029972752
+      "precision": 0.17763679619349723,
+      "recall": 0.5125858123569794,
+      "f1": 0.26383981154299174
     },
     "aspect_relaxed": {
-      "precision": 0.1838340486409156,
-      "recall": 0.5881006864988558,
-      "f1": 0.2801089918256131
+      "precision": 0.1942902458366376,
+      "recall": 0.5606407322654462,
+      "f1": 0.2885747938751473
     },
     "pair_exact": {
-      "precision": 0.12804005722460657,
-      "recall": 0.4096109839816934,
-      "f1": 0.19509536784741147
+      "precision": 0.15384615384615385,
+      "recall": 0.4439359267734554,
+      "f1": 0.22850412249705537
     },
     "pair_relaxed": {
-      "precision": 0.15593705293276108,
-      "recall": 0.4988558352402746,
-      "f1": 0.23760217983651227
+      "precision": 0.17129262490087233,
+      "recall": 0.494279176201373,
+      "f1": 0.2544169611307421
     }
   },
-  "avg_predictions_per_review": 4.66,
+  "avg_predictions_per_review": 4.203333333333333,
   "prediction_mapping_routes": {
-    "head_term": 71,
-    "fallback": 709,
-    "generic_unmapped": 263,
-    "aspect_term": 262,
-    "reason_term": 93
+    "fallback": 604,
+    "generic_unmapped": 224,
+    "aspect_term": 294,
+    "head_term": 37,
+    "reason_term": 102
   },
   "gold_mapping_routes": {
     "aspect_term": 685,
@@ -187,6 +187,40 @@
     "head_term": 4,
     "generic_unmapped": 2
   },
-  "cross_domain_drop_span": {},
-  "cross_domain_drop_category_informational": {}
+  "prompt_version": "v2",
+  "failed_sentences": 41,
+  "failure_breakdown": {
+    "aspect not a span of the review": 22,
+    "reason not a span of the review": 17,
+    "malformed JSON": 2
+  },
+  "retry_recovered_sentences": 17,
+  "cross_domain_drop_span": {
+    "aspect_exact": {
+      "in_domain": 0.6271312083024462,
+      "target": 0.26383981154299174,
+      "abs_drop": 0.36329139675945443,
+      "rel_drop": 0.5792908915230545
+    },
+    "pair_exact": {
+      "in_domain": 0.5663454410674574,
+      "target": 0.22850412249705537,
+      "abs_drop": 0.33784131857040206,
+      "rel_drop": 0.5965287156432884
+    }
+  },
+  "cross_domain_drop_category_informational": {
+    "aspect_exact": {
+      "in_domain": 0.6271312083024462,
+      "target": 0.38309859154929576,
+      "abs_drop": 0.2440326167531504,
+      "rel_drop": 0.3891252955082742
+    },
+    "pair_exact": {
+      "in_domain": 0.5663454410674574,
+      "target": 0.32,
+      "abs_drop": 0.24634544106745743,
+      "rel_drop": 0.43497382198952883
+    }
+  }
 }
