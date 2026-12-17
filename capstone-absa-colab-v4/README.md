@@ -35,7 +35,7 @@ The category also covers shoes, jewelry, watches and bags, so the report describ
 
 ## Results
 
-All LLM runs: `unsloth/Llama-3.2-3B-Instruct` in 4-bit on Google Colab, NVIDIA Tesla T4 (16 GB). QLoRA ran for 3 epochs on the 2,703 training sentences. Seed 42 everywhere (`src/common.py`).
+All LLM runs: `unsloth/Llama-3.2-3B-Instruct` in 4-bit on Google Colab, NVIDIA Tesla T4 (16 GB), with the Colab host CPU and RAM observed in a T4 session on 2026-12-17: 2 vCPUs (Intel Xeon @ 2.00 GHz, KVM virtual machine) and 12 GB RAM (about 11 GB available), no swap. Colab hardware can vary between sessions. The no-GPU steps (error analysis, significance, annotation agreement, normalisation ablation) ran on a 16-core, 31 GB Linux server. QLoRA ran for 3 epochs on the 2,703 training sentences. Seed 42 everywhere (`src/common.py`).
 Package versions: `results/pip_freeze.txt` (torch 2.14.1, transformers 5.22.1, peft 0.21.2, bitsandbytes 0.50.2).
 
 ### Source domains (test set, 1,025 sentences)
@@ -213,7 +213,7 @@ streamlit run app.py
 ```
 
 `notebooks/colab_run.ipynb` runs the same steps on Colab. Step-by-step notes: `docs/RUNBOOK.md`.
-The trained adapter is not in git (too large); it is to be published on the Hugging Face Hub or as a GitHub Release.
+The trained adapter (`absa-qlora-v4`, LoRA r=16, base `unsloth/Llama-3.2-3B-Instruct`) is not in git (too large). Download: [Hugging Face Hub](https://huggingface.co/DisniR/absa-qlora-v4) (`adapter_model.safetensors`, 37 MB, public), or the [Google Drive folder](https://drive.google.com/drive/folders/1tb6md7bdTv9Tvjy5XE4eAn1ccsekxI8o?usp=drive_link). The Drive folder also holds `checkpoint-*` subfolders; they are training snapshots and are not needed. Load it with `PeftModel.from_pretrained(base_model, "DisniR/absa-qlora-v4")` or pass the downloaded folder as `--adapter`.
 
 ## Limitations
 
