@@ -26,7 +26,7 @@ def main():
             "Abs. drop (span)", "Rel. drop (span)", "Net-sentiment corr. (Spearman)", "Scored / gold reviews",
             "JSON validity (clothing sentences)", "s/review (clothing)"]
     lines = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
-    for m in ("baseline", "baseline_lr", "prompted", "finetuned", "finetuned+setfit"):
+    for m in ("baseline", "baseline_lr", "prompted_v1", "prompted", "finetuned", "finetuned+setfit"):
         c = load(f"clothing_{m}.json")
         if not c:
             continue

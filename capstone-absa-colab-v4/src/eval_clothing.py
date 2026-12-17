@@ -78,6 +78,7 @@ def main():
     ap.add_argument("--model", default="meta-llama/Meta-Llama-3-8B-Instruct")
     ap.add_argument("--adapter", default="adapters/absa-qlora")
     ap.add_argument("--tag", default="", help="suffix for the output file, e.g. +setfit")
+    ap.add_argument("--prompt", default="v1", choices=["v1", "v2"], help="prompt version for --method prompted")
     a = ap.parse_args()
     set_seed()
     gold = {r["review_id"]: r["aspects"] for r in read_jsonl(DATA / "annotation" / "gold_labels.jsonl")}
@@ -88,10 +89,10 @@ def main():
     texts = [pipeline[i]["text"] for i in ids]
     sentences = {pipeline[i]["text"]: pipeline[i]["sentences"] for i in ids}     # same units as the aggregation
     print("gold reviews:", len(ids))
-    extractor = get_extractor(a.method, a.model, a.adapter)
+    extractor = get_extractor(a.method, a.model, a.adapter, a.prompt)
     t0 = time.time()
     res = extract_reviews(texts, extractor, sentences.__getitem__)
-    secs = (time.time() - t0) / max(len(ids), 1)
+    secs = (getattr(extractor, "elapsed", None) or (time.time() - t0)) / max(len(ids), 1)   # LLM: model time only (resume-safe)
     n_sent, n_fail = sum(r["n_sent"] for r in res), sum(r["n_failed"] for r in res)
     canon = Canonicaliser()
     sc = compute_scores(res, [gold[i] for i in ids], texts, canon)
@@ -99,6 +100,11 @@ def main():
     out = {"method": a.method + a.tag, "domain": "clothing", "gold_reviews": len(ids),
            "sentence_json_validity_rate": 1 - n_fail / max(n_sent, 1), "seconds_per_review": secs,
            "level_of_primary_metrics": "category (canonical aspect categories, one label per category per review)", **sc}
+    if hasattr(extractor, "failures"):            # LLM methods: why sentences failed after the retry
+        out["prompt_version"] = a.prompt if a.method == "prompted" else "v1"
+        out["failed_sentences"] = n_fail
+        out["failure_breakdown"] = dict(extractor.failures)
+        out["retry_recovered_sentences"] = extractor.retry_recovered
     write_jsonl([{"review_id": rid, "ok": r["ok"], "pred": r["items"], "gold": gold[rid],
                   "pred_categories": p, "gold_categories": g}
                  for rid, r, p, g in zip(ids, res, sys_cat, gold_cat)], RESULTS / f"preds_clothing_{a.method}{a.tag}.jsonl")

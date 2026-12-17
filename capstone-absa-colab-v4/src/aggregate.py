@@ -41,10 +41,11 @@ if __name__ == "__main__":
     ap.add_argument("--limit", type=int, default=None, help="number of reviews (LLM methods are slow)")
     ap.add_argument("--model", default="meta-llama/Meta-Llama-3-8B-Instruct")
     ap.add_argument("--adapter", default="adapters/absa-qlora")
+    ap.add_argument("--prompt", default="v1", choices=["v1", "v2"], help="prompt version for --method prompted")
     a = ap.parse_args()
     rows = read_jsonl(a.input)[: a.limit]
     sents = [s for r in rows for s in r["sentences"]]
-    res = get_extractor(a.method, a.model, a.adapter)(sents)      # sentence-level extraction, then merged per review
+    res = get_extractor(a.method, a.model, a.adapter, a.prompt)(sents)      # sentence-level extraction, then merged per review
     per_review, k = [], 0
     for r in rows:
         chunk = res[k:k + len(r["sentences"])]
