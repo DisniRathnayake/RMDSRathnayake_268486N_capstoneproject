@@ -1,0 +1,165 @@
+{
+  "n_boot": 2000,
+  "seed": 42,
+  "clothing_category": {
+    "finetuned vs prompted": {
+      "strict_all_300": {
+        "f1_a": 0.392,
+        "f1_b": 0.3,
+        "diff": 0.092,
+        "ci95": [
+          0.063,
+          0.123
+        ],
+        "share_a_better": 1.0,
+        "units": 300
+      },
+      "both_valid": {
+        "f1_a": 0.395,
+        "f1_b": 0.32,
+        "diff": 0.075,
+        "ci95": [
+          0.045,
+          0.105
+        ],
+        "share_a_better": 1.0,
+        "units": 261
+      }
+    },
+    "finetuned vs baseline": {
+      "strict_all_300": {
+        "f1_a": 0.392,
+        "f1_b": 0.176,
+        "diff": 0.216,
+        "ci95": [
+          0.181,
+          0.25
+        ],
+        "share_a_better": 1.0,
+        "units": 300
+      },
+      "both_valid": {
+        "f1_a": 0.394,
+        "f1_b": 0.177,
+        "diff": 0.216,
+        "ci95": [
+          0.181,
+          0.251
+        ],
+        "share_a_better": 1.0,
+        "units": 297
+      }
+    },
+    "prompted vs baseline": {
+      "strict_all_300": {
+        "f1_a": 0.3,
+        "f1_b": 0.176,
+        "diff": 0.124,
+        "ci95": [
+          0.086,
+          0.159
+        ],
+        "share_a_better": 1.0,
+        "units": 300
+      },
+      "both_valid": {
+        "f1_a": 0.32,
+        "f1_b": 0.186,
+        "diff": 0.134,
+        "ci95": [
+          0.096,
+          0.172
+        ],
+        "share_a_better": 1.0,
+        "units": 262
+      }
+    },
+    "finetuned vs baseline_lr": {
+      "strict_all_300": {
+        "f1_a": 0.392,
+        "f1_b": 0.158,
+        "diff": 0.234,
+        "ci95": [
+          0.2,
+          0.268
+        ],
+        "share_a_better": 1.0,
+        "units": 300
+      },
+      "both_valid": {
+        "f1_a": 0.394,
+        "f1_b": 0.16,
+        "diff": 0.234,
+        "ci95": [
+          0.201,
+          0.268
+        ],
+        "share_a_better": 1.0,
+        "units": 297
+      }
+    }
+  },
+  "source_test_span": {
+    "finetuned vs prompted (strict, all sentences)": {
+      "f1_a": 0.75,
+      "f1_b": 0.56,
+      "diff": 0.19,
+      "ci95": [
+        0.163,
+        0.216
+      ],
+      "share_a_better": 1.0,
+      "units": 1025
+    }
+  },
+  "sentiment_given_found": {
+    "clothing_category/baseline": {
+      "accuracy": 0.862,
+      "matched": 116,
+      "ci95": [
+        0.795,
+        0.922
+      ]
+    },
+    "clothing_category/baseline_lr": {
+      "accuracy": 0.776,
+      "matched": 116,
+      "ci95": [
+        0.694,
+        0.85
+      ]
+    },
+    "clothing_category/prompted": {
+      "accuracy": 0.835,
+      "matched": 340,
+      "ci95": [
+        0.793,
+        0.874
+      ]
+    },
+    "clothing_category/finetuned": {
+      "accuracy": 0.885,
+      "matched": 338,
+      "ci95": [
+        0.851,
+        0.918
+      ]
+    },
+    "source_test_span/prompted": {
+      "accuracy": 0.903,
+      "matched": 846,
+      "ci95": [
+        0.879,
+        0.925
+      ]
+    },
+    "source_test_span/finetuned": {
+      "accuracy": 0.91,
+      "matched": 1067,
+      "ci95": [
+        0.886,
+        0.931
+      ]
+    }
+  }
+}

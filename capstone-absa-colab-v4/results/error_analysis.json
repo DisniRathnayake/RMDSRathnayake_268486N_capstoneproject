@@ -1,0 +1,2646 @@
+{
+  "baseline": {
+    "reviews": 300,
+    "gold_labels": 833,
+    "predicted_labels": 306,
+    "correct": 100,
+    "wrong_sentiment": 16,
+    "missed": 717,
+    "spurious": 190,
+    "share_gold_missed": 0.861,
+    "share_gold_found_with_wrong_sentiment": 0.019,
+    "share_predictions_spurious": 0.621,
+    "reviews_with_no_prediction": 0.34,
+    "per_category": {
+      "fit": {
+        "gold": 94,
+        "recall": 0.11,
+        "sentiment_right_when_found": 0.9
+      },
+      "style": {
+        "gold": 94,
+        "recall": 0.16,
+        "sentiment_right_when_found": 1.0
+      },
+      "material": {
+        "gold": 76,
+        "recall": 0.18,
+        "sentiment_right_when_found": 0.86
+      },
+      "comfort": {
+        "gold": 66,
+        "recall": 0.09,
+        "sentiment_right_when_found": 1.0
+      },
+      "quality": {
+        "gold": 57,
+        "recall": 0.3,
+        "sentiment_right_when_found": 0.71
+      },
+      "size": {
+        "gold": 56,
+        "recall": 0.07,
+        "sentiment_right_when_found": 0.25
+      },
+      "price": {
+        "gold": 30,
+        "recall": 0.17,
+        "sentiment_right_when_found": 1.0
+      },
+      "color": {
+        "gold": 30,
+        "recall": 0.4,
+        "sentiment_right_when_found": 0.92
+      },
+      "durability": {
+        "gold": 22,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "stretch": {
+        "gold": 17,
+        "recall": 0.12,
+        "sentiment_right_when_found": 1.0
+      },
+      "length": {
+        "gold": 15,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "stitching": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "usability": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sleeve": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "breathability": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "thickness": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "weight": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "warmth": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "functionality": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "strap": {
+        "gold": 7,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "odor": {
+        "gold": 6,
+        "recall": 0.5,
+        "sentiment_right_when_found": 0.67
+      },
+      "zipper": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "shrinkage": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "packaging": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "support": {
+        "gold": 6,
+        "recall": 0.17,
+        "sentiment_right_when_found": 0.0
+      },
+      "authenticity": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "opacity": {
+        "gold": 5,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "care": {
+        "gold": 5,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "waistband": {
+        "gold": 5,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "shape": {
+        "gold": 5,
+        "recall": 0.4,
+        "sentiment_right_when_found": 0.5
+      },
+      "pocket": {
+        "gold": 5,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "cushioning": {
+        "gold": 5,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "pattern": {
+        "gold": 4,
+        "recall": 0.75,
+        "sentiment_right_when_found": 1.0
+      },
+      "neckline": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "button": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "traction": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "wrinkles": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "chain": {
+        "gold": 4,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "waist": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sole": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "finish": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 0.0
+      },
+      "detail": {
+        "gold": 3,
+        "recall": 0.67,
+        "sentiment_right_when_found": 1.0
+      },
+      "toe box": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "coverage": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "adjustability": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "cup": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "variety": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "hook": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "cut": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "compression": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "latch": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "string": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "lining": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "width": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "heel": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "snap": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "crotch": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "shipping": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "closure": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "feel": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "height": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "softness": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "armhole": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "insert": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "ruching": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "second hand": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "capacity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tangling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "noise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sash": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "adhesion": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "timekeeping": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "customer service": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "hair pin": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "mobility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rib band": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "leg width": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "clasp": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "post": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hinge": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "screw": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "wire edge": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "ankle height": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "fastener": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "top": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "knit": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "shoulder": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "button placement": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "neckband": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "quantity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tag": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "cooling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "texture": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "handle": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "waterproofing": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "description": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "wind protection": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "packability": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "order accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "liner": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "security feature": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "fur": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "mechanism": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hardware": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "heating": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "power pack": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "bulk": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "itchiness": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "product accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "jacket": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "condensation": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "compartment": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "reversibility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "stone": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "brim": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tie": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "drying speed": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      }
+    },
+    "top_spurious": [
+      [
+        "shoe",
+        7
+      ],
+      [
+        "shirt",
+        6
+      ],
+      [
+        "dress",
+        5
+      ],
+      [
+        "way",
+        4
+      ],
+      [
+        "bra",
+        4
+      ],
+      [
+        "foot",
+        4
+      ],
+      [
+        "size",
+        3
+      ],
+      [
+        "review",
+        3
+      ]
+    ]
+  },
+  "baseline_lr": {
+    "reviews": 300,
+    "gold_labels": 833,
+    "predicted_labels": 306,
+    "correct": 90,
+    "wrong_sentiment": 26,
+    "missed": 717,
+    "spurious": 190,
+    "share_gold_missed": 0.861,
+    "share_gold_found_with_wrong_sentiment": 0.031,
+    "share_predictions_spurious": 0.621,
+    "reviews_with_no_prediction": 0.34,
+    "per_category": {
+      "fit": {
+        "gold": 94,
+        "recall": 0.11,
+        "sentiment_right_when_found": 0.8
+      },
+      "style": {
+        "gold": 94,
+        "recall": 0.16,
+        "sentiment_right_when_found": 0.8
+      },
+      "material": {
+        "gold": 76,
+        "recall": 0.18,
+        "sentiment_right_when_found": 0.79
+      },
+      "comfort": {
+        "gold": 66,
+        "recall": 0.09,
+        "sentiment_right_when_found": 0.67
+      },
+      "quality": {
+        "gold": 57,
+        "recall": 0.3,
+        "sentiment_right_when_found": 0.76
+      },
+      "size": {
+        "gold": 56,
+        "recall": 0.07,
+        "sentiment_right_when_found": 0.5
+      },
+      "price": {
+        "gold": 30,
+        "recall": 0.17,
+        "sentiment_right_when_found": 1.0
+      },
+      "color": {
+        "gold": 30,
+        "recall": 0.4,
+        "sentiment_right_when_found": 0.75
+      },
+      "durability": {
+        "gold": 22,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "stretch": {
+        "gold": 17,
+        "recall": 0.12,
+        "sentiment_right_when_found": 1.0
+      },
+      "length": {
+        "gold": 15,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "stitching": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "usability": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sleeve": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "breathability": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "thickness": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "weight": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "warmth": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "functionality": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "strap": {
+        "gold": 7,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "odor": {
+        "gold": 6,
+        "recall": 0.5,
+        "sentiment_right_when_found": 0.67
+      },
+      "zipper": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "shrinkage": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "packaging": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "support": {
+        "gold": 6,
+        "recall": 0.17,
+        "sentiment_right_when_found": 0.0
+      },
+      "authenticity": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "opacity": {
+        "gold": 5,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "care": {
+        "gold": 5,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "waistband": {
+        "gold": 5,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "shape": {
+        "gold": 5,
+        "recall": 0.4,
+        "sentiment_right_when_found": 1.0
+      },
+      "pocket": {
+        "gold": 5,
+        "recall": 0.2,
+        "sentiment_right_when_found": 0.0
+      },
+      "cushioning": {
+        "gold": 5,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "pattern": {
+        "gold": 4,
+        "recall": 0.75,
+        "sentiment_right_when_found": 1.0
+      },
+      "neckline": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "button": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "traction": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "wrinkles": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "chain": {
+        "gold": 4,
+        "recall": 0.5,
+        "sentiment_right_when_found": 0.5
+      },
+      "waist": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sole": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "finish": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 0.0
+      },
+      "detail": {
+        "gold": 3,
+        "recall": 0.67,
+        "sentiment_right_when_found": 0.5
+      },
+      "toe box": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "coverage": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "adjustability": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "cup": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "variety": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "hook": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "cut": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "compression": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "latch": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "string": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "lining": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "width": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "heel": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "snap": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "crotch": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "shipping": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "closure": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "feel": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "height": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "softness": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "armhole": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "insert": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "ruching": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "second hand": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "capacity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tangling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "noise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sash": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "adhesion": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "timekeeping": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "customer service": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "hair pin": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "mobility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rib band": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "leg width": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "clasp": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "post": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hinge": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "screw": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "wire edge": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "ankle height": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.0
+      },
+      "fastener": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "top": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "knit": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "shoulder": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "button placement": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "neckband": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "quantity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tag": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "cooling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "texture": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "handle": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "waterproofing": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "description": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "wind protection": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "packability": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "order accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "liner": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "security feature": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "fur": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "mechanism": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hardware": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "heating": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "power pack": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "bulk": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "itchiness": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "product accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "jacket": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "condensation": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "compartment": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "reversibility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "stone": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "brim": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tie": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "drying speed": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      }
+    },
+    "top_spurious": [
+      [
+        "shoe",
+        7
+      ],
+      [
+        "shirt",
+        6
+      ],
+      [
+        "dress",
+        5
+      ],
+      [
+        "way",
+        4
+      ],
+      [
+        "bra",
+        4
+      ],
+      [
+        "foot",
+        4
+      ],
+      [
+        "size",
+        3
+      ],
+      [
+        "review",
+        3
+      ]
+    ]
+  },
+  "prompted": {
+    "reviews": 300,
+    "gold_labels": 833,
+    "predicted_labels": 1210,
+    "correct": 326,
+    "wrong_sentiment": 67,
+    "missed": 440,
+    "spurious": 817,
+    "share_gold_missed": 0.528,
+    "share_gold_found_with_wrong_sentiment": 0.08,
+    "share_predictions_spurious": 0.675,
+    "reviews_with_no_prediction": 0.0,
+    "per_category": {
+      "fit": {
+        "gold": 94,
+        "recall": 0.52,
+        "sentiment_right_when_found": 0.8
+      },
+      "style": {
+        "gold": 94,
+        "recall": 0.41,
+        "sentiment_right_when_found": 0.72
+      },
+      "material": {
+        "gold": 76,
+        "recall": 0.62,
+        "sentiment_right_when_found": 0.79
+      },
+      "comfort": {
+        "gold": 66,
+        "recall": 0.44,
+        "sentiment_right_when_found": 0.93
+      },
+      "quality": {
+        "gold": 57,
+        "recall": 0.47,
+        "sentiment_right_when_found": 0.89
+      },
+      "size": {
+        "gold": 56,
+        "recall": 0.43,
+        "sentiment_right_when_found": 0.83
+      },
+      "price": {
+        "gold": 30,
+        "recall": 0.57,
+        "sentiment_right_when_found": 0.88
+      },
+      "color": {
+        "gold": 30,
+        "recall": 0.77,
+        "sentiment_right_when_found": 0.87
+      },
+      "durability": {
+        "gold": 22,
+        "recall": 0.27,
+        "sentiment_right_when_found": 1.0
+      },
+      "stretch": {
+        "gold": 17,
+        "recall": 0.76,
+        "sentiment_right_when_found": 1.0
+      },
+      "length": {
+        "gold": 15,
+        "recall": 0.4,
+        "sentiment_right_when_found": 0.83
+      },
+      "stitching": {
+        "gold": 9,
+        "recall": 0.22,
+        "sentiment_right_when_found": 1.0
+      },
+      "usability": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sleeve": {
+        "gold": 9,
+        "recall": 0.67,
+        "sentiment_right_when_found": 0.67
+      },
+      "breathability": {
+        "gold": 8,
+        "recall": 0.25,
+        "sentiment_right_when_found": 1.0
+      },
+      "thickness": {
+        "gold": 8,
+        "recall": 0.62,
+        "sentiment_right_when_found": 0.4
+      },
+      "weight": {
+        "gold": 8,
+        "recall": 0.62,
+        "sentiment_right_when_found": 0.6
+      },
+      "warmth": {
+        "gold": 8,
+        "recall": 0.5,
+        "sentiment_right_when_found": 0.75
+      },
+      "functionality": {
+        "gold": 8,
+        "recall": 0.12,
+        "sentiment_right_when_found": 0.0
+      },
+      "strap": {
+        "gold": 7,
+        "recall": 0.71,
+        "sentiment_right_when_found": 0.4
+      },
+      "odor": {
+        "gold": 6,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "zipper": {
+        "gold": 6,
+        "recall": 0.67,
+        "sentiment_right_when_found": 0.75
+      },
+      "shrinkage": {
+        "gold": 6,
+        "recall": 0.17,
+        "sentiment_right_when_found": 0.0
+      },
+      "packaging": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "support": {
+        "gold": 6,
+        "recall": 0.17,
+        "sentiment_right_when_found": 1.0
+      },
+      "authenticity": {
+        "gold": 6,
+        "recall": 0.17,
+        "sentiment_right_when_found": 1.0
+      },
+      "opacity": {
+        "gold": 5,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "care": {
+        "gold": 5,
+        "recall": 0.4,
+        "sentiment_right_when_found": 1.0
+      },
+      "waistband": {
+        "gold": 5,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "shape": {
+        "gold": 5,
+        "recall": 0.4,
+        "sentiment_right_when_found": 1.0
+      },
+      "pocket": {
+        "gold": 5,
+        "recall": 0.8,
+        "sentiment_right_when_found": 1.0
+      },
+      "cushioning": {
+        "gold": 5,
+        "recall": 0.4,
+        "sentiment_right_when_found": 1.0
+      },
+      "pattern": {
+        "gold": 4,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.75
+      },
+      "neckline": {
+        "gold": 4,
+        "recall": 0.25,
+        "sentiment_right_when_found": 1.0
+      },
+      "button": {
+        "gold": 4,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "traction": {
+        "gold": 4,
+        "recall": 0.5,
+        "sentiment_right_when_found": 0.5
+      },
+      "wrinkles": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "chain": {
+        "gold": 4,
+        "recall": 0.75,
+        "sentiment_right_when_found": 0.67
+      },
+      "waist": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 0.0
+      },
+      "sole": {
+        "gold": 3,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.67
+      },
+      "finish": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "detail": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "toe box": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "coverage": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "adjustability": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "cup": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "variety": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "hook": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "cut": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "compression": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.5
+      },
+      "latch": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "string": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "lining": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "width": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "heel": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "snap": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "crotch": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "shipping": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "closure": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "feel": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "height": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "softness": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "armhole": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "insert": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "ruching": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "second hand": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "capacity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tangling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "noise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sash": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "adhesion": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "timekeeping": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "customer service": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "hair pin": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.0
+      },
+      "mobility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rib band": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "leg width": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "clasp": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "post": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "hinge": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "screw": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "wire edge": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "ankle height": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "fastener": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "top": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "knit": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "shoulder": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "button placement": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "neckband": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "quantity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tag": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "cooling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "texture": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "handle": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "waterproofing": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "description": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "wind protection": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "packability": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "order accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "liner": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "security feature": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "fur": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "mechanism": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hardware": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "heating": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "power pack": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "bulk": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "itchiness": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "product accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "jacket": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "condensation": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "compartment": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "reversibility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "stone": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "brim": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tie": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "drying speed": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      }
+    },
+    "top_spurious": [
+      [
+        "it",
+        44
+      ],
+      [
+        "generic",
+        35
+      ],
+      [
+        "they",
+        20
+      ],
+      [
+        "fit",
+        18
+      ],
+      [
+        "size",
+        16
+      ],
+      [
+        "them",
+        14
+      ],
+      [
+        "foot",
+        11
+      ],
+      [
+        "material",
+        9
+      ]
+    ]
+  },
+  "finetuned": {
+    "reviews": 300,
+    "gold_labels": 833,
+    "predicted_labels": 697,
+    "correct": 299,
+    "wrong_sentiment": 40,
+    "missed": 494,
+    "spurious": 358,
+    "share_gold_missed": 0.593,
+    "share_gold_found_with_wrong_sentiment": 0.048,
+    "share_predictions_spurious": 0.514,
+    "reviews_with_no_prediction": 0.077,
+    "per_category": {
+      "fit": {
+        "gold": 94,
+        "recall": 0.43,
+        "sentiment_right_when_found": 0.93
+      },
+      "style": {
+        "gold": 94,
+        "recall": 0.29,
+        "sentiment_right_when_found": 0.96
+      },
+      "material": {
+        "gold": 76,
+        "recall": 0.67,
+        "sentiment_right_when_found": 0.78
+      },
+      "comfort": {
+        "gold": 66,
+        "recall": 0.18,
+        "sentiment_right_when_found": 0.83
+      },
+      "quality": {
+        "gold": 57,
+        "recall": 0.42,
+        "sentiment_right_when_found": 0.96
+      },
+      "size": {
+        "gold": 56,
+        "recall": 0.36,
+        "sentiment_right_when_found": 0.75
+      },
+      "price": {
+        "gold": 30,
+        "recall": 0.73,
+        "sentiment_right_when_found": 0.91
+      },
+      "color": {
+        "gold": 30,
+        "recall": 0.77,
+        "sentiment_right_when_found": 0.87
+      },
+      "durability": {
+        "gold": 22,
+        "recall": 0.09,
+        "sentiment_right_when_found": 0.5
+      },
+      "stretch": {
+        "gold": 17,
+        "recall": 0.53,
+        "sentiment_right_when_found": 0.78
+      },
+      "length": {
+        "gold": 15,
+        "recall": 0.4,
+        "sentiment_right_when_found": 0.83
+      },
+      "stitching": {
+        "gold": 9,
+        "recall": 0.44,
+        "sentiment_right_when_found": 1.0
+      },
+      "usability": {
+        "gold": 9,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sleeve": {
+        "gold": 9,
+        "recall": 0.56,
+        "sentiment_right_when_found": 0.8
+      },
+      "breathability": {
+        "gold": 8,
+        "recall": 0.25,
+        "sentiment_right_when_found": 1.0
+      },
+      "thickness": {
+        "gold": 8,
+        "recall": 0.12,
+        "sentiment_right_when_found": 1.0
+      },
+      "weight": {
+        "gold": 8,
+        "recall": 0.38,
+        "sentiment_right_when_found": 1.0
+      },
+      "warmth": {
+        "gold": 8,
+        "recall": 0.25,
+        "sentiment_right_when_found": 1.0
+      },
+      "functionality": {
+        "gold": 8,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "strap": {
+        "gold": 7,
+        "recall": 0.71,
+        "sentiment_right_when_found": 0.6
+      },
+      "odor": {
+        "gold": 6,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "zipper": {
+        "gold": 6,
+        "recall": 0.67,
+        "sentiment_right_when_found": 1.0
+      },
+      "shrinkage": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "packaging": {
+        "gold": 6,
+        "recall": 0.17,
+        "sentiment_right_when_found": 1.0
+      },
+      "support": {
+        "gold": 6,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "authenticity": {
+        "gold": 6,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "opacity": {
+        "gold": 5,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "care": {
+        "gold": 5,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "waistband": {
+        "gold": 5,
+        "recall": 0.2,
+        "sentiment_right_when_found": 1.0
+      },
+      "shape": {
+        "gold": 5,
+        "recall": 0.4,
+        "sentiment_right_when_found": 1.0
+      },
+      "pocket": {
+        "gold": 5,
+        "recall": 0.8,
+        "sentiment_right_when_found": 1.0
+      },
+      "cushioning": {
+        "gold": 5,
+        "recall": 0.4,
+        "sentiment_right_when_found": 1.0
+      },
+      "pattern": {
+        "gold": 4,
+        "recall": 0.75,
+        "sentiment_right_when_found": 1.0
+      },
+      "neckline": {
+        "gold": 4,
+        "recall": 0.25,
+        "sentiment_right_when_found": 1.0
+      },
+      "button": {
+        "gold": 4,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "traction": {
+        "gold": 4,
+        "recall": 0.25,
+        "sentiment_right_when_found": 1.0
+      },
+      "wrinkles": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "chain": {
+        "gold": 4,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "waist": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 0.0
+      },
+      "sole": {
+        "gold": 3,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "finish": {
+        "gold": 3,
+        "recall": 0.33,
+        "sentiment_right_when_found": 1.0
+      },
+      "detail": {
+        "gold": 3,
+        "recall": 0.67,
+        "sentiment_right_when_found": 1.0
+      },
+      "toe box": {
+        "gold": 3,
+        "recall": 0.67,
+        "sentiment_right_when_found": 1.0
+      },
+      "coverage": {
+        "gold": 3,
+        "recall": 0.67,
+        "sentiment_right_when_found": 1.0
+      },
+      "adjustability": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "cup": {
+        "gold": 3,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "variety": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hook": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "cut": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.5
+      },
+      "compression": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "latch": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "string": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "lining": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "width": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "heel": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.5
+      },
+      "snap": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "crotch": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "shipping": {
+        "gold": 2,
+        "recall": 0.5,
+        "sentiment_right_when_found": 1.0
+      },
+      "closure": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "feel": {
+        "gold": 2,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "height": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "softness": {
+        "gold": 2,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "armhole": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "insert": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "ruching": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "second hand": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "capacity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tangling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "noise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "sash": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "adhesion": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "timekeeping": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "customer service": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "hair pin": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "mobility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rib band": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "leg width": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "clasp": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "post": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hinge": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "screw": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.0
+      },
+      "wire edge": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "ankle height": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "fastener": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "top": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "knit": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "shoulder": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "button placement": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "neckband": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "quantity": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tag": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "cooling": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "rise": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "texture": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "handle": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "waterproofing": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "description": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "wind protection": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "packability": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "order accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "liner": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "security feature": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "fur": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "mechanism": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "hardware": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "heating": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "power pack": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 0.0
+      },
+      "bulk": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "itchiness": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "product accuracy": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "jacket": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "condensation": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "compartment": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "reversibility": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "stone": {
+        "gold": 1,
+        "recall": 1.0,
+        "sentiment_right_when_found": 1.0
+      },
+      "brim": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "tie": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      },
+      "drying speed": {
+        "gold": 1,
+        "recall": 0.0,
+        "sentiment_right_when_found": null
+      }
+    },
+    "top_spurious": [
+      [
+        "size",
+        14
+      ],
+      [
+        "material",
+        13
+      ],
+      [
+        "shirt",
+        8
+      ],
+      [
+        "dress",
+        7
+      ],
+      [
+        "fit",
+        7
+      ],
+      [
+        "care",
+        6
+      ],
+      [
+        "made",
+        5
+      ],
+      [
+        "pant",
+        5
+      ]
+    ]
+  },
+  "generic_filter_whatif": {
+    "baseline": {
+      "default": {
+        "precision": 0.327,
+        "recall": 0.12,
+        "f1": 0.176
+      },
+      "generic_dropped": {
+        "precision": 0.386,
+        "recall": 0.12,
+        "f1": 0.183
+      }
+    },
+    "baseline_lr": {
+      "default": {
+        "precision": 0.294,
+        "recall": 0.108,
+        "f1": 0.158
+      },
+      "generic_dropped": {
+        "precision": 0.347,
+        "recall": 0.108,
+        "f1": 0.165
+      }
+    },
+    "prompted": {
+      "default": {
+        "precision": 0.267,
+        "recall": 0.399,
+        "f1": 0.32
+      },
+      "generic_dropped": {
+        "precision": 0.323,
+        "recall": 0.399,
+        "f1": 0.357
+      }
+    },
+    "finetuned": {
+      "default": {
+        "precision": 0.431,
+        "recall": 0.362,
+        "f1": 0.394
+      },
+      "generic_dropped": {
+        "precision": 0.462,
+        "recall": 0.362,
+        "f1": 0.406
+      }
+    }
+  },
+  "llm_excluded_vs_scored": {
+    "prompted": {
+      "excluded": {
+        "reviews": 38,
+        "mean_words": 60.6,
+        "mean_sentences": 5.13,
+        "mean_longest_sentence_words": 21.5,
+        "mean_rating": 2.84,
+        "share_1_2_star": 0.42
+      },
+      "scored": {
+        "reviews": 262,
+        "mean_words": 45.0,
+        "mean_sentences": 3.94,
+        "mean_longest_sentence_words": 18.6,
+        "mean_rating": 3.02,
+        "share_1_2_star": 0.4
+      }
+    },
+    "finetuned": {
+      "excluded": {
+        "reviews": 3,
+        "mean_words": 31.7,
+        "mean_sentences": 3.67,
+        "mean_longest_sentence_words": 14.3,
+        "mean_rating": 3.0,
+        "share_1_2_star": 0.33
+      },
+      "scored": {
+        "reviews": 297,
+        "mean_words": 47.2,
+        "mean_sentences": 4.09,
+        "mean_longest_sentence_words": 19.1,
+        "mean_rating": 3.0,
+        "share_1_2_star": 0.4
+      }
+    }
+  }
+}

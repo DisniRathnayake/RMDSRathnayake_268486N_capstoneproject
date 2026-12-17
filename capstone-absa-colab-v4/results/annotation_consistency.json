@@ -1,0 +1,63 @@
+{
+  "n_reviews": 30,
+  "span_level": {
+    "aspect_exact": {
+      "precision": 0.6166666666666667,
+      "recall": 0.4457831325301205,
+      "f1": 0.5174825174825175
+    },
+    "aspect_relaxed": {
+      "precision": 0.6333333333333333,
+      "recall": 0.4578313253012048,
+      "f1": 0.5314685314685315
+    },
+    "pair_exact": {
+      "precision": 0.5666666666666667,
+      "recall": 0.40963855421686746,
+      "f1": 0.4755244755244755
+    },
+    "pair_relaxed": {
+      "precision": 0.5833333333333334,
+      "recall": 0.42168674698795183,
+      "f1": 0.48951048951048953
+    }
+  },
+  "category_level": {
+    "aspect_exact": {
+      "precision": 0.6949152542372882,
+      "recall": 0.4939759036144578,
+      "f1": 0.5774647887323943
+    },
+    "aspect_relaxed": {
+      "precision": 0.7288135593220338,
+      "recall": 0.5180722891566265,
+      "f1": 0.6056338028169013
+    },
+    "pair_exact": {
+      "precision": 0.6101694915254238,
+      "recall": 0.43373493975903615,
+      "f1": 0.5070422535211268
+    },
+    "pair_relaxed": {
+      "precision": 0.6440677966101694,
+      "recall": 0.4578313253012048,
+      "f1": 0.5352112676056338
+    }
+  },
+  "labels_batch1": 83,
+  "labels_batch2": 59,
+  "reviews_with_no_label": {
+    "batch1": 0,
+    "batch2": 1
+  },
+  "kappa_category_mentioned": {
+    "kappa": 0.581,
+    "cells": 990,
+    "taxonomy_categories": 33
+  },
+  "kappa_sentiment_on_shared_categories": {
+    "kappa": 0.781,
+    "n": 41,
+    "raw_agreement": 0.878
+  }
+}
