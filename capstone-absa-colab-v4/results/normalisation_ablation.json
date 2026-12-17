@@ -1,0 +1,333 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "seeds": [
+    "fit",
+    "size",
+    "comfort",
+    "style",
+    "quality",
+    "durability",
+    "material",
+    "color",
+    "price",
+    "length",
+    "stretch",
+    "breathability",
+    "thickness",
+    "weight",
+    "warmth",
+    "usability",
+    "functionality",
+    "shrinkage",
+    "packaging",
+    "odor",
+    "support",
+    "cushioning",
+    "authenticity",
+    "opacity",
+    "care",
+    "wrinkles",
+    "stitching",
+    "pattern",
+    "adjustability",
+    "shape",
+    "traction",
+    "zipper",
+    "customer service"
+  ],
+  "tau_grid": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8
+  ],
+  "tau_chosen_on_tuning_half": {
+    "embed": 0.45,
+    "hybrid": 0.55
+  },
+  "tuning_sweep_mean_f1_llm": {
+    "embed": {
+      "0.3": 0.3053,
+      "0.35": 0.3129,
+      "0.4": 0.3429,
+      "0.45": 0.3622,
+      "0.5": 0.34,
+      "0.55": 0.3599,
+      "0.6": 0.3409,
+      "0.65": 0.3146,
+      "0.7": 0.2785,
+      "0.75": 0.2685,
+      "0.8": 0.234
+    },
+    "hybrid": {
+      "0.3": 0.3437,
+      "0.35": 0.3476,
+      "0.4": 0.3663,
+      "0.45": 0.3915,
+      "0.5": 0.3741,
+      "0.55": 0.3929,
+      "0.6": 0.3883,
+      "0.65": 0.3799,
+      "0.7": 0.3713,
+      "0.75": 0.3692,
+      "0.8": 0.3613
+    }
+  },
+  "tuning_reviews": 100,
+  "held_out_reviews": 200,
+  "scores": {
+    "baseline": {
+      "none": {
+        "held_out_pair_f1": 0.089,
+        "held_out_precision": 0.16,
+        "held_out_recall": 0.062,
+        "held_out_aspect_f1": 0.117,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.103,
+        "all_scored_reviews": 300
+      },
+      "hand": {
+        "held_out_pair_f1": 0.168,
+        "held_out_precision": 0.304,
+        "held_out_recall": 0.117,
+        "held_out_aspect_f1": 0.204,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.176,
+        "all_scored_reviews": 300
+      },
+      "embed": {
+        "held_out_pair_f1": 0.172,
+        "held_out_precision": 0.313,
+        "held_out_recall": 0.118,
+        "held_out_aspect_f1": 0.218,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.181,
+        "all_scored_reviews": 300
+      },
+      "hybrid": {
+        "held_out_pair_f1": 0.191,
+        "held_out_precision": 0.347,
+        "held_out_recall": 0.132,
+        "held_out_aspect_f1": 0.234,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.201,
+        "all_scored_reviews": 300
+      },
+      "source_test_pair_f1_span": 0.41619682214249104
+    },
+    "baseline_lr": {
+      "none": {
+        "held_out_pair_f1": 0.081,
+        "held_out_precision": 0.146,
+        "held_out_recall": 0.056,
+        "held_out_aspect_f1": 0.117,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.091,
+        "all_scored_reviews": 300
+      },
+      "hand": {
+        "held_out_pair_f1": 0.155,
+        "held_out_precision": 0.279,
+        "held_out_recall": 0.107,
+        "held_out_aspect_f1": 0.204,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.158,
+        "all_scored_reviews": 300
+      },
+      "embed": {
+        "held_out_pair_f1": 0.163,
+        "held_out_precision": 0.297,
+        "held_out_recall": 0.113,
+        "held_out_aspect_f1": 0.218,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.169,
+        "all_scored_reviews": 300
+      },
+      "hybrid": {
+        "held_out_pair_f1": 0.174,
+        "held_out_precision": 0.315,
+        "held_out_recall": 0.12,
+        "held_out_aspect_f1": 0.234,
+        "held_out_scored_reviews": 200,
+        "all_pair_f1": 0.181,
+        "all_scored_reviews": 300
+      },
+      "source_test_pair_f1_span": 0.3844182470527934
+    },
+    "prompted": {
+      "none": {
+        "held_out_pair_f1": 0.172,
+        "held_out_precision": 0.141,
+        "held_out_recall": 0.22,
+        "held_out_aspect_f1": 0.203,
+        "held_out_scored_reviews": 172,
+        "all_pair_f1": 0.169,
+        "all_scored_reviews": 262
+      },
+      "hand": {
+        "held_out_pair_f1": 0.316,
+        "held_out_precision": 0.26,
+        "held_out_recall": 0.403,
+        "held_out_aspect_f1": 0.377,
+        "held_out_scored_reviews": 172,
+        "all_pair_f1": 0.32,
+        "all_scored_reviews": 262
+      },
+      "embed": {
+        "held_out_pair_f1": 0.308,
+        "held_out_precision": 0.258,
+        "held_out_recall": 0.382,
+        "held_out_aspect_f1": 0.365,
+        "held_out_scored_reviews": 172,
+        "all_pair_f1": 0.315,
+        "all_scored_reviews": 262
+      },
+      "hybrid": {
+        "held_out_pair_f1": 0.359,
+        "held_out_precision": 0.297,
+        "held_out_recall": 0.453,
+        "held_out_aspect_f1": 0.426,
+        "held_out_scored_reviews": 172,
+        "all_pair_f1": 0.358,
+        "all_scored_reviews": 262
+      },
+      "source_test_pair_f1_span": 0.5663454410674574
+    },
+    "finetuned": {
+      "none": {
+        "held_out_pair_f1": 0.251,
+        "held_out_precision": 0.275,
+        "held_out_recall": 0.231,
+        "held_out_aspect_f1": 0.282,
+        "held_out_scored_reviews": 197,
+        "all_pair_f1": 0.252,
+        "all_scored_reviews": 297
+      },
+      "hand": {
+        "held_out_pair_f1": 0.405,
+        "held_out_precision": 0.447,
+        "held_out_recall": 0.37,
+        "held_out_aspect_f1": 0.453,
+        "held_out_scored_reviews": 197,
+        "all_pair_f1": 0.394,
+        "all_scored_reviews": 297
+      },
+      "embed": {
+        "held_out_pair_f1": 0.361,
+        "held_out_precision": 0.404,
+        "held_out_recall": 0.326,
+        "held_out_aspect_f1": 0.418,
+        "held_out_scored_reviews": 197,
+        "all_pair_f1": 0.374,
+        "all_scored_reviews": 297
+      },
+      "hybrid": {
+        "held_out_pair_f1": 0.434,
+        "held_out_precision": 0.48,
+        "held_out_recall": 0.395,
+        "held_out_aspect_f1": 0.484,
+        "held_out_scored_reviews": 197,
+        "all_pair_f1": 0.433,
+        "all_scored_reviews": 297
+      },
+      "source_test_pair_f1_span": 0.7509667440061872
+    }
+  },
+  "significance_heldout": {
+    "prompted: embed vs hand": {
+      "f1_a": 0.308,
+      "f1_b": 0.316,
+      "diff": -0.008,
+      "ci95": [
+        -0.049,
+        0.03
+      ],
+      "share_a_better": 0.334,
+      "units": 172
+    },
+    "prompted: hybrid vs hand": {
+      "f1_a": 0.359,
+      "f1_b": 0.316,
+      "diff": 0.043,
+      "ci95": [
+        0.021,
+        0.066
+      ],
+      "share_a_better": 1.0,
+      "units": 172
+    },
+    "prompted: embed vs none": {
+      "f1_a": 0.308,
+      "f1_b": 0.172,
+      "diff": 0.136,
+      "ci95": [
+        0.098,
+        0.17
+      ],
+      "share_a_better": 1.0,
+      "units": 172
+    },
+    "finetuned: embed vs hand": {
+      "f1_a": 0.361,
+      "f1_b": 0.405,
+      "diff": -0.044,
+      "ci95": [
+        -0.084,
+        -0.008
+      ],
+      "share_a_better": 0.011,
+      "units": 197
+    },
+    "finetuned: hybrid vs hand": {
+      "f1_a": 0.434,
+      "f1_b": 0.405,
+      "diff": 0.028,
+      "ci95": [
+        0.005,
+        0.051
+      ],
+      "share_a_better": 0.995,
+      "units": 197
+    },
+    "finetuned: embed vs none": {
+      "f1_a": 0.361,
+      "f1_b": 0.251,
+      "diff": 0.11,
+      "ci95": [
+        0.065,
+        0.151
+      ],
+      "share_a_better": 1.0,
+      "units": 197
+    }
+  },
+  "embed_routes": {
+    "baseline": {
+      "embed_reason": 43,
+      "embed_aspect": 188,
+      "unmapped": 80
+    },
+    "baseline_lr": {
+      "embed_reason": 44,
+      "embed_aspect": 187,
+      "unmapped": 80
+    },
+    "prompted": {
+      "embed_reason": 152,
+      "embed_aspect": 559,
+      "unmapped": 399
+    },
+    "finetuned": {
+      "embed_aspect": 482,
+      "embed_reason": 96,
+      "unmapped": 143
+    }
+  }
+}
