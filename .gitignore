@@ -11,6 +11,8 @@ amazon_clothing_sample.jsonl
 **/data/processed/clothing_*.jsonl
 # Annotation sheets contain review text; gold_labels.jsonl (IDs + labels) is committed
 **/data/annotation/batch*.csv
+# Prompt-comparison run on unlabelled Amazon sentences: its predictions file stores the review text
+**/results/preds_prompted_ab_clothing_nongold_*.jsonl
 # Official SemEval-2014 gold test XML, downloaded by scripts/fetch_data.py semeval-gold
 semeval_gold/
 
